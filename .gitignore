@@ -3,3 +3,5 @@
 *.log
 *.tmp
 Thumbs.db
+# Simulation executables
+alu_sim
